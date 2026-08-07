@@ -25,3 +25,5 @@ SELECT Plant_Des,
 FROM vbl_sale
 GROUP BY Plant_Des
 ORDER BY Total_Sale DESC;
+
+
